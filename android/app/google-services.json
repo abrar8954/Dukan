@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "921639087884",
+    "project_id": "dukanfiba",
+    "storage_bucket": "dukanfiba.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:921639087884:android:b590b4ddbbae283e17e329",
+        "android_client_info": {
+          "package_name": "com.dukan"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "921639087884-amjoickfk0fdnf6baef6kon4k08q04eu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_gkZMzegVK6lWyiVSZsIpLISZZqD0itg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "921639087884-amjoickfk0fdnf6baef6kon4k08q04eu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
